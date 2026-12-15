@@ -1,6 +1,6 @@
 # MovieFlix releases and updates
 
-This public repository is the official MovieFlix Android **release and update-feed repository**. It hosts the public update manifest (`movieflix.json`) and APK assets attached to GitHub Releases. Application source code is maintained separately in the private [`mauricegift/movieflix`](https://github.com/mauricegift/movieflix) repository.
+This public repository is the official MovieFlix Android **release and update-feed repository**. It hosts the public update manifest (`movieflix.json`) and APK assets attached to GitHub Releases. Application source code is maintained separately in a private repository.
 
 ## Download MovieFlix
 
