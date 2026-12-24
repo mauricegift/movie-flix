@@ -34,11 +34,11 @@ Visit the official website at [movieflix.gifted.co.ke](https://movieflix.gifted.
 
 ```json
 {
-  "latestVersion": "1.0.3",
+  "latestVersion": "1.0.4",
   "minimumVersion": "1.0.0",
   "forceUpdate": false,
-  "message": "MovieFlix 1.0.3: More reliable sports streams with match search and sorting, live-football alerts, improved downloads with multi-episode selection and next-episode playback, bulk phone saving with optional subtitle export, and refined audio-dub, offline playback, privacy, and cache controls.",
-  "downloadUrl": "https://github.com/mauricegift/movie-flix/releases/latest/download/movieflix-v1.0.3.apk"
+  "message": "MovieFlix 1.0.4: Improved movie detail and download-source handling, refreshed the sports-stream feed, updated the floating menu with Music and Novels, and placed My List and Downloads last. Release minification was reverted for compatibility.",
+  "downloadUrl": "https://github.com/mauricegift/movie-flix/releases/latest/download/movieflix-v1.0.4.apk"
 }
 ```
 
